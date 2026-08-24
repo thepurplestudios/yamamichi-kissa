@@ -1,9 +1,12 @@
 import Background from "@/components/background/Background";
+import TopBar from "@/components/ui/TopBar";
 
 export default function Home() {
   return (
     <main className="relative min-h-screen overflow-hidden">
       <Background />
+
+      <TopBar />
 
       <div className="relative z-10 flex min-h-screen items-center justify-center">
         <div className="text-center">
@@ -20,7 +23,7 @@ export default function Home() {
             山道喫茶
           </h1>
 
-          <p className="mt-3! text-sm tracking-[0.3em] text-white/70">
+          <p className="mt-5! text-sm tracking-[0.3em] text-white/70">
             YAMAMICHI KISSA
           </p>
         </div>
