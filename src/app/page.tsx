@@ -1,4 +1,5 @@
 import Background from "@/components/background/Background";
+import RadioPlayer from "@/components/radio/RadioPlayer";
 import TopBar from "@/components/ui/TopBar";
 
 export default function Home() {
@@ -28,6 +29,8 @@ export default function Home() {
           </p>
         </div>
       </div>
+
+      <RadioPlayer />
     </main>
   );
 }
